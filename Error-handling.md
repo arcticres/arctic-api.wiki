@@ -6,6 +6,7 @@ try {
 } 
 catch \Arctic\Exception $e {
     // handle error here
+    // errors could be a malformed query during development, incorrect credentials or communications errors
 }
 ```
 
