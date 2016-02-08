@@ -2,7 +2,7 @@ If you intend to use the Arctic API to provide live information on your website,
 
 By default, the code looks for the presence of any of the following extensions and uses them for caching (in order):
 
-* [APC](http://php.net/manual/en/book.apc.php) - Likely to be deprecated, due to no ongoing development.
+* [APC](http://php.net/manual/en/book.apc.php) - Likely to be deprecated, due to a lack ongoing development.
 * [XCache](https://xcache.lighttpd.net)
 
 If none of the above extensions can be found, the system will performs "local" caching which will cache information within the current session so repeated load calls to the same object will only require a single request.
