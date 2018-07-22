@@ -22,22 +22,30 @@ The Arctic API exposes a number of objects that can be accessed via the API, som
 
 * Business groups (`/api/rest/businessgroup`) - read only
 * Accounts (`/api/account`) - read only
-* Persons (`/api/rest/person`) - read/write
-  * Email addresses (`/api/rest/person/<id>/emailaddress`)
-  * Addresses (`/api/rest/person/<id>/address`)
-  * Phone numbers (`/api/rest/person/<id>/phonenumber`)
-  * Notes (`/api/rest/person/<id>/note`)
-* Invoice (`/api/rest/invoice`) - read only
+* Activities (`/api/activity`) - read only
+* Guides (`/api/guide`) - read only
+* Invoices (`/api/rest/invoice`) - read only
   * Sections (`/api/rest/person/<id>/group`)
     * Items (`/api/rest/person/<id>/group/<id>/item`)
       * Subitems (`/api/rest/person/<id>/group/<id>/item/<id>/subitem`)
   * General items (`/api/rest/person/<id>/item`)
   * Transactions (`api/rest/person/<id>/transaction`)
+* Persons (`/api/rest/person`) - read/write
+  * Email addresses (`/api/rest/person/<id>/emailaddress`)
+  * Addresses (`/api/rest/person/<id>/address`)
+  * Phone numbers (`/api/rest/person/<id>/phonenumber`)
+  * Notes (`/api/rest/person/<id>/note`)
+* Rentals (`/api/rest/rental`) - read only
+  * Rental includes (`/api/rest/rental/<id>/include`)
 * Rental items (`/api/rest/rentalitem`) - read only
   * Pricing levels (`/api/rest/rentalitem/<id>/pricinglevel`)
+  * Reservations (`/api/rest/reservation/<id>/member`)
+* Reservations (`/api/rest/reservation`) - read only
+  * Reservation guests (`/api/rest/reservation/<id>/member`)
 * Trip types (`/api/rest/triptype`) - read only
   * Pricing levels (`/api/rest/triptype/<id>/pricinglevel`)
   * Add-ons (`/api/rest/triptype/<id>/component`)
 * Trips (`/api/rest/trip`) - read only
   * Pricing levels (`/api/rest/trip/<id>/pricinglevel`)
   * Add-ons (`/api/rest/trip/<id>/component`)
+  * Guides (`/api/rest/trip/<id>/guide`)
