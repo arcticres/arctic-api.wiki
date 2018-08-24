@@ -21,15 +21,15 @@ Alternatively, if you have an API username and password, you can directly reques
 The Arctic API exposes a number of objects that can be accessed via the API, some are read only and some are read/write. The objects currently accessible via the API include:
 
 * Business groups (`/api/rest/businessgroup`) - read only
-* Accounts (`/api/account`) - read only
-* Activities (`/api/activity`) - read only
-* Guides (`/api/guide`) - read only
+* Accounts (`/api/rest/account`) - read only
+* Activities (`/api/rest/activity`) - read only
+* Guides (`/api/rest/guide`) - read only
 * Invoices (`/api/rest/invoice`) - read only
-  * Sections (`/api/rest/person/<id>/group`)
-    * Items (`/api/rest/person/<id>/group/<id>/item`)
-      * Subitems (`/api/rest/person/<id>/group/<id>/item/<id>/subitem`)
-  * General items (`/api/rest/person/<id>/item`)
-  * Transactions (`api/rest/person/<id>/transaction`)
+  * Sections (`/api/rest/invoice/<id>/group`)
+    * Items (`/api/rest/invoice/<id>/group/<id>/item`)
+      * Subitems (`/api/rest/invoice/<id>/group/<id>/item/<id>/subitem`)
+  * General items (`/api/rest/invoice/<id>/item`)
+  * Transactions (`api/rest/invoice/<id>/transaction`)
 * Persons (`/api/rest/person`) - read/write
   * Email addresses (`/api/rest/person/<id>/emailaddress`)
   * Addresses (`/api/rest/person/<id>/address`)
