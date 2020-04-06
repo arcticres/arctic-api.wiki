@@ -4,7 +4,7 @@ Some of the basic details are explained below, if you want to connect directly t
 
 **Authentication**
 
-Authentication is via an [OAuth 2.0](https://oauth.net/2/) implementation, and can either be associated with a specific user's credentials (by sending the user to a login page, and receiving an authorization code after they complete the login) or can us installation specific API keys.
+Authentication is via an [OAuth 2.0](https://oauth.net/2/) implementation, and can either be associated with a specific user's credentials (by sending the user to a login page, and receiving an authorization code after they complete the login) or can use installation specific API keys.
 
 The OAuth 2.0 user login URL is:
 
