@@ -40,6 +40,8 @@ The Arctic API exposes a number of objects that can be accessed via the API, som
 * Rental items (`/api/rest/rentalitem`) - read only
   * Pricing levels (`/api/rest/rentalitem/<id>/pricinglevel`)
   * Reservations (`/api/rest/reservation/<id>/member`)
+* Inventory items (`/api/rest/inventory`) - read only
+* Inventory allocations (`/api/rest/allocation`) - read only
 * Reservations (`/api/rest/reservation`) - read only
   * Reservation guests (`/api/rest/reservation/<id>/member`)
 * Trip types (`/api/rest/triptype`) - read only
