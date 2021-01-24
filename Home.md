@@ -53,5 +53,5 @@ The Arctic API exposes a number of objects that can be accessed via the API, som
   * Pricing levels (`/api/rest/trip/<id>/pricinglevel`)
   * Add-ons (`/api/rest/trip/<id>/component`)
   * Guides (`/api/rest/trip/<id>/guide`)
-* Trip Form Responses (`api\rest\tripformresponse`) - read only
-* Evaluation Responses (`api\rest\evaluationresponse`) - read only
+* Trip Form Responses (`/api/rest/tripformresponse`) - read only
+* Evaluation Responses (`/api/rest/evaluationresponse`) - read only
