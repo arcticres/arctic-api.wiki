@@ -24,6 +24,8 @@ The Arctic API exposes a number of objects that can be accessed via the API, som
 * Accounts (`/api/rest/account`) - read only
 * Activities (`/api/rest/activity`) - read only
 * Guides (`/api/rest/guide`) - read only
+* Inquiries (`/api/rest/inquiry`) - read/write
+* Tasks (`/api/rest/task`) - read/write
 * Invoices (`/api/rest/invoice`) - read only
   * Sections (`/api/rest/invoice/<id>/group`)
     * Items (`/api/rest/invoice/<id>/group/<id>/item`)
@@ -51,3 +53,5 @@ The Arctic API exposes a number of objects that can be accessed via the API, som
   * Pricing levels (`/api/rest/trip/<id>/pricinglevel`)
   * Add-ons (`/api/rest/trip/<id>/component`)
   * Guides (`/api/rest/trip/<id>/guide`)
+* Trip Form Responses (`api\rest\tripformresponse`) - read only
+* Evaluation Responses (`api\rest\evaluationresponse`) - read only
